@@ -2,7 +2,7 @@
 
 Página em homenagem às maiores lendas do rock. Reúne links diretos para os sites oficiais de bandas como Linkin Park, Metallica, Nirvana, Queen, Green Day, Iron Maiden e Red Hot Chili Peppers, para quem quer explorar discografias, videoclipes e histórias.
 
-**Acesse:** https://lucacoxta.github.io/portalrock-frontend/
+**Acesse:** https://lucacoxta.github.io/portal-do-rock/
 
 ![Página inicial do Portal do Rock](docs/preview.jpg)
 
@@ -21,7 +21,7 @@ Página em homenagem às maiores lendas do rock. Reúne links diretos para os si
 ## Como rodar
 
 ```bash
-git clone https://github.com/lucacoxta/portalrock-frontend.git
+git clone https://github.com/lucacoxta/portal-do-rock.git
 ```
 
 Depois, abra o `index.html` no navegador.
