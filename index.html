@@ -2,58 +2,41 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Portal do Rock</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal do Rock | As lendas do rock</title>
+  <meta name="description" content="Uma homenagem às maiores bandas de rock: Linkin Park, Metallica, Nirvana, Queen, Iron Maiden, Green Day e Red Hot Chili Peppers.">
+  <meta property="og:image" content="https://lucacoxta.github.io/portal-do-rock/docs/preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
+  <header class="hero">
+    <p class="hero__kicker">Portal do Rock</p>
+    <h1>As lendas<br>do <span>rock</span></h1>
+    <p class="hero__text">Uma homenagem às bandas que moldaram o som de gerações. O rock não é só um estilo musical: é um movimento que transformou culturas, uniu pessoas e deu voz a sentimentos intensos.</p>
+    <a class="btn" href="#bandas">Conhecer as bandas ↓</a>
+  </header>
 
-  <!-- Menu com imagens -->
-  <nav>
-    <a href="https://www.linkinpark.com" target="_blank">
-      <img src="images/Linkin_Park_logo_2024.svg.png" alt="Logo da banda Linkin Park" title="Linkin Park">
-    </a>
-    <a href="https://www.metallica.com" target="_blank">
-      <img src="images/[CITYPNG.COM]Metallica White Logo Transparent PNG - 2000x2000.png" alt="Logo da banda Metallica" title="Metallica">
-    </a>
-    <a href="https://www.nirvana.com" target="_blank">
-      <img src="images/pngwing.com.png" alt="Logo da banda Nirvana" title="Nirvana">
-    </a>
-    <a href="https://www.redhotchilipeppers.com" target="_blank">
-      <img src="images/red hot.png" alt="Logo da banda Red Hot Chili Peppers" title="Red Hot Chili Peppers">
-    </a>
-    <a href="https://www.greenday.com" target="_blank">
-      <img src="images/green-day-seeklogo.png" alt="Logo da banda Green Day" title="Green Day">
-    </a>
-    <a href="https://www.ironmaiden.com" target="_blank">
-      <img src="images/iron-maiden-seeklogo.png" alt="Logo da banda Iron Maiden" title="Iron Maiden">
-    </a>
-    <a href="https://www.queenonline.com" target="_blank">
-      <img src="images/queen.png" alt="Logo da banda Queen" title="Queen">
-    </a>
-  </nav>
-
-  <!-- Conteúdo principal -->
-  <main>
-    <h1>Bem-vindo ao Portal do Rock 🤘</h1>
-    <p>
-      Este portal é uma homenagem às maiores lendas do rock de todos os tempos. Aqui você encontra links diretos para os sites oficiais de bandas icônicas como Linkin Park, Metallica, Nirvana, Queen e muito mais. Explore discografias completas, mergulhe em videoclipes históricos, descubra curiosidades e conheça as trajetórias que moldaram o som de gerações.
-    </p>
-    <p>
-      O rock não é apenas um estilo musical — é um movimento que transformou culturas, uniu pessoas e deu voz a sentimentos intensos. Se o som das guitarras distorcidas também faz seu coração bater mais forte, este é o seu lugar. Bem-vindo ao universo do rock!
-    </p>
-
-    <!-- Adicionando o GIF abaixo do texto -->
-    <div class="gif-container">
-      <img src="images/headbang-butthead.gif" alt="GIF de Rock" class="rock-gif">
+  <main id="bandas" class="wrap">
+    <div class="tools">
+      <label class="search">
+        <span class="sr-only">Buscar banda</span>
+        <input type="search" id="busca" placeholder="Buscar banda, gênero ou álbum..." autocomplete="off">
+      </label>
+      <div class="chips" id="filtros" role="group" aria-label="Filtrar por década"></div>
     </div>
-
+    <p class="count" id="contagem" aria-live="polite"></p>
+    <div class="grid" id="grade"></div>
+    <p class="empty" id="vazio" hidden>Nenhuma banda encontrada. Tente outro nome.</p>
   </main>
 
-  <!-- Rodapé -->
-  <footer>
-    <p>&copy; 2025 - Portal do Rock | Desenvolvido por Lucas da Costa Ferreira</p>
+  <footer class="foot">
+    <p>Feito por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener">Lucas da Costa Ferreira</a>. Os logos pertencem às respectivas bandas.</p>
+    <p>Quer o som de uma? Clique no card e vá para o site oficial.</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

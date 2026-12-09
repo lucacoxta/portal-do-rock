@@ -1,0 +1,49 @@
+/* Portal do Rock · Lucas da Costa Ferreira */
+:root { --bg: #0d0d0f; --card: #17171a; --line: #2a2a2f; --text: #f3f1ec; --muted: #a09d96; --pink: #ff2e74; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font: 400 1rem/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.wrap { width: min(100% - 40px, 1180px); margin-inline: auto; }
+
+.hero { position: relative; padding: clamp(90px, 14vw, 160px) 20px clamp(70px, 10vw, 110px); text-align: center; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 46, 116, .22), transparent 60%), repeating-linear-gradient(90deg, transparent 0 79px, rgba(255,255,255,.03) 79px 80px); }
+.hero__kicker { font-weight: 700; letter-spacing: .3em; text-transform: uppercase; font-size: .8rem; color: var(--pink); margin-bottom: 18px; }
+.hero h1 { font: 400 clamp(4rem, 13vw, 9.5rem)/.88 "Anton", Impact, sans-serif; text-transform: uppercase; letter-spacing: .01em; }
+.hero h1 span { color: transparent; -webkit-text-stroke: 2px var(--pink); }
+.hero__text { max-width: 620px; margin: 26px auto 32px; color: #d4d1ca; font-size: 1.1rem; }
+.btn { display: inline-block; padding: 14px 26px; border-radius: 999px; background: var(--pink); color: #fff; font-weight: 700; text-decoration: none; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); background: #ff5590; }
+
+.tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin: 10px 0 14px; }
+.search input { width: min(380px, 100%); padding: 14px 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; }
+.search input:focus { outline: none; border-color: var(--pink); }
+.search { flex: 1 1 280px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 9px 15px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); font: 600 .85rem "Inter", sans-serif; cursor: pointer; transition: all .2s; }
+.chip:hover { color: var(--text); border-color: #444; }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.count { color: var(--muted); font-size: .9rem; margin-bottom: 18px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; padding-bottom: 80px; }
+.band { display: flex; flex-direction: column; border-radius: 18px; overflow: hidden; background: var(--card); border: 1px solid var(--line); text-decoration: none; transition: transform .3s, border-color .3s, box-shadow .3s; }
+.band:hover { transform: translateY(-6px); border-color: var(--cor); box-shadow: 0 24px 50px -24px var(--cor); }
+.band__logo { height: 190px; display: grid; place-items: center; padding: 26px; }
+.band__logo--escuro { background: radial-gradient(circle at 50% 40%, #26262b, #111113); }
+.band__logo--claro { background: radial-gradient(circle at 50% 40%, #ffffff, #e6e3dc); }
+.band__logo img { max-height: 138px; width: auto; object-fit: contain; transition: transform .4s; }
+.band:hover .band__logo img { transform: scale(1.07) rotate(-2deg); }
+.band__body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
+.band__ano { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--cor); }
+.band h2 { font: 400 1.9rem/1.05 "Anton", Impact, sans-serif; text-transform: uppercase; margin: 6px 0 16px; }
+.band dl { display: grid; gap: 8px; margin-bottom: 18px; }
+.band dt { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.band dd { font-size: .95rem; }
+.band__link { margin-top: auto; font-weight: 600; font-size: .9rem; color: var(--cor); }
+.empty { text-align: center; color: var(--muted); padding: 40px 0 100px; }
+
+.foot { border-top: 1px solid var(--line); padding: 26px 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: .85rem; color: var(--muted); max-width: 1220px; margin: 0 auto; }
+.foot a { color: var(--text); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
